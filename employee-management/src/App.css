@@ -1,0 +1,55 @@
+body{
+  font-family: Arial;
+  background:#f4f6f9;
+}
+
+.container{
+  width:1100px;
+  margin:auto;
+  margin-top:40px;
+}
+
+.card{
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 0 10px rgba(0,0,0,.1);
+  margin-bottom:20px;
+}
+
+.center{
+  text-align: center;
+  margin-top: 15%;
+}
+input,select{
+  padding:10px;
+  margin:5px;
+  border:1px solid #ccc;
+  border-radius:5px;
+}
+
+button{
+  padding:8px 14px;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.addBtn{ background:#28a745; color:white;}
+.editBtn{ background:#ffc107;}
+.delBtn{ background:#dc3545; color:white;}
+.clearBtn{ background:black; color:white;}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+th,td{
+  padding:12px;
+  border-bottom:1px solid #ddd;
+  text-align:center;
+}
+
+.statusActive{color:green;font-weight:bold}
+.statusInactive{color:red;font-weight:bold}
